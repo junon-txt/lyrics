@@ -1,4 +1,5 @@
 import { useState } from 'preact/hooks'
+import { siSpotify, siYoutubemusic, siApplemusic } from 'simple-icons'
 
 // Embedded player. YouTube loads only when played (no third-party requests before that);
 // Spotify shows its compact embed when a track id is set. Links cover the rest.
@@ -9,9 +10,9 @@ export default function Player({ media, title, artist }) {
   const q = encodeURIComponent(media.search || `${artist} ${title}`)
 
   const links = [
-    ['Spotify', media.spotify ? `https://open.spotify.com/track/${media.spotify}` : `https://open.spotify.com/search/${q}`],
-    ['YouTube Music', media.youtube ? `https://music.youtube.com/watch?v=${media.youtube}` : `https://music.youtube.com/search?q=${q}`],
-    media.appleMusic && ['Apple Music', media.appleMusic],
+    [siSpotify, media.spotify ? `https://open.spotify.com/track/${media.spotify}` : `https://open.spotify.com/search/${q}`],
+    [siYoutubemusic, media.youtube ? `https://music.youtube.com/watch?v=${media.youtube}` : `https://music.youtube.com/search?q=${q}`],
+    media.appleMusic && [siApplemusic, media.appleMusic],
   ].filter(Boolean)
 
   return (
@@ -57,8 +58,11 @@ export default function Player({ media, title, artist }) {
       )}
 
       <div class="player__links">
-        <span>Listen on</span>
-        {links.map(([label, href]) => <a href={href} target="_blank" rel="noopener">{label}</a>)}
+        {links.map(([icon, href]) => (
+          <a href={href} target="_blank" rel="noopener" title={`Listen on ${icon.title}`} aria-label={`Listen on ${icon.title}`} style={`--brand:#${icon.hex}`}>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d={icon.path} fill="currentColor" /></svg>
+          </a>
+        ))}
       </div>
     </div>
   )

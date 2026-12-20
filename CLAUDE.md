@@ -2,7 +2,7 @@
 
 Static lyrics + essays site. Read README.md for the content format.
 
-- Stack: Astro 7 + MDX, Preact 11 islands. No other runtime deps.
+- Stack: Astro 7 + MDX, Preact 11 islands. Platform icons from simple-icons (import single icons only, e.g. `siSpotify`, so the bundle stays small).
 - Preact 11 does NOT append `px` to numeric style values: always pass strings (`'12px'`).
 - Islands share module state (src/lib/store.js). Persistent stores start at their default and
   only read localStorage in `load()` (called from an effect) so SSR and hydration agree.

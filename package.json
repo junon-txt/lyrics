@@ -17,5 +17,8 @@
     "@fontsource/noto-serif-jp": "^5.3.2",
     "astro": "^7.5.2",
     "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "simple-icons": "^16.41.0"
   }
 }
