@@ -1,0 +1,13 @@
+// Template. Paste the real lyrics here: one sung line per text line,
+// a blank line between stanzas, [Section] labels optional.
+
+[Verse 1]
+Paste the first verse here,
+one line per sung line.
+Each line gets a number,
+so you can point at it from the essay.
+
+[Chorus]
+A blank line or a [Label] starts a new stanza.
+Select any words to highlight them,
+or tap a line number to leave a note.

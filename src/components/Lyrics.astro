@@ -1,0 +1,16 @@
+---
+// <Lyrics lines="5-8" /> inside a song's index.mdx: an excerpt of that song's lyrics,
+// rendered by the same component as the full panel (same view settings and notes).
+// <Lyrics song="other-slug" lines="1-2" /> quotes another song.
+import LyricsView from './LyricsView.jsx'
+import { songBySlug } from '../lib/songs.js'
+
+const { lines = '', song: slug = Astro.params.slug } = Astro.props
+const song = await songBySlug(slug)
+if (!song) throw new Error(`<Lyrics>: unknown song "${slug}"`)
+const [from, to] = String(lines).split('-').map(Number)
+---
+<figure class="excerpt" style={`--accent:${song.accent}`}>
+  <LyricsView client:visible song={song} from={from || 1} to={to || from || Infinity} variant="excerpt" />
+  {slug !== Astro.params.slug && <figcaption>{song.title} — {song.artist}</figcaption>}
+</figure>

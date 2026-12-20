@@ -1,0 +1,25 @@
+---
+import '@fontsource-variable/newsreader'
+import '@fontsource-variable/newsreader/wght-italic.css'
+import '@fontsource-variable/inter'
+import '@fontsource/noto-serif-jp/400.css'
+import '@fontsource/noto-serif-jp/600.css'
+import '../styles/global.css'
+
+const { title, description = 'Songs I like, with lyrics, translations and notes.', accent } = Astro.props
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/')
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+  </head>
+  <body style={accent ? `--accent:${accent}` : undefined}>
+    <slot />
+  </body>
+</html>

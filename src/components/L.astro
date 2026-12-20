@@ -1,0 +1,5 @@
+---
+// <L n="12">some words</L> — a reference to lyric line 12. Hover (or tap) shows it in the panel.
+const { n, song } = Astro.props
+---
+<a href={`#line-${n}`} class="lref" data-line={n} data-song={song}><slot /></a>

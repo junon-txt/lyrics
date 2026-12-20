@@ -1,0 +1,26 @@
+// Template — replace with the real lyrics. Each lyric line is a block of
+// "lang: text" lines; a blank line ends the block. [Section] starts a stanza.
+// {漢字|かんじ|meaning} adds a reading (shown above) and a meaning (on hover);
+// any other kanji gets its meaning from the Unihan dictionary (npm run dict).
+
+[Verse 1]
+ja: ここに{歌詞|かし|lyrics}を{貼|は}り{付|つ}けてください
+romaji: koko ni kashi o haritsukete kudasai
+en: Paste the lyrics here
+
+ja: 一行ごとに日本語とローマ字と英語を書きます
+romaji: ichigyō goto ni nihongo to rōmaji to eigo o kakimasu
+en: For each line, write Japanese, romaji and English
+
+ja: {漢字|かんじ|Chinese characters}に{触|ふ}れると{意味|いみ|meaning}が{出|で}ます
+romaji: kanji ni fureru to imi ga demasu
+en: Touch a kanji and its meaning appears
+
+[Chorus]
+ja: 光と影、夢と言葉
+romaji: hikari to kage, yume to kotoba
+en: Light and shadow, dreams and words
+
+ja: 好きな言葉を選んで、色を付けて残せます
+romaji: suki na kotoba o erande, iro o tsukete nokosemasu
+en: Select the words you love and keep them in colour
