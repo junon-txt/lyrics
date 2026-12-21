@@ -1,26 +1,194 @@
-// Template — replace with the real lyrics. Each lyric line is a block of
-// "lang: text" lines; a blank line ends the block. [Section] starts a stanza.
-// {漢字|かんじ|meaning} adds a reading (shown above) and a meaning (on hover);
-// any other kanji gets its meaning from the Unihan dictionary (npm run dict).
+// For You — 宇多田ヒカル. Transcription, romaji and English translation by the site author.
 
 [Verse 1]
-ja: ここに{歌詞|かし|lyrics}を{貼|は}り{付|つ}けてください
-romaji: koko ni kashi o haritsukete kudasai
-en: Paste the lyrics here
+ja: ヘッドフォンをして　ひとごみの中に隠れると
+romaji: Heddofon wo shite hitogomi no naka ni kakureru to
+en: When I put on my headphones and hide in the crowd,
 
-ja: 一行ごとに日本語とローマ字と英語を書きます
-romaji: ichigyō goto ni nihongo to rōmaji to eigo o kakimasu
-en: For each line, write Japanese, romaji and English
+ja: もう自分は消えてしまったんじゃないかと思うの
+romaji: Mou jibun wa kiete shimattan janai ka to omou no
+en: I start to feel like maybe I’ve disappeared.
 
-ja: {漢字|かんじ|Chinese characters}に{触|ふ}れると{意味|いみ|meaning}が{出|で}ます
-romaji: kanji ni fureru to imi ga demasu
-en: Touch a kanji and its meaning appears
+ja: 自分の足音さえ　消してくれるような音楽
+romaji: Jibun no ashioto sae keshite kureru you na ongaku
+en: The music that seems to erase even the sound of my footsteps,
+
+ja: ケンカのことも君をも忘れるまで踊っていたい
+romaji: Kenka no koto mo kimi wo mo wasureru made odotteitai
+en: I want to keep dancing until I forget about the fight and you.
+
+---
+ja: 散らかった部屋に帰ると
+romaji: Chirakatta heya ni kaeru to
+en: When I return to my messy room,
+
+ja: 君の存在で　自分の孤独確認する
+romaji: Kimi no sonzai de jibun no kodoku kakunin suru
+en: I confirm my loneliness through your presence.
 
 [Chorus]
-ja: 光と影、夢と言葉
-romaji: hikari to kage, yume to kotoba
-en: Light and shadow, dreams and words
+ja: 誰かの為じゃなく　自分の為にだけ
+romaji: Dareka no tame janaku jibun no tame ni dake
+en: Not for someone else, but only for myself,
 
-ja: 好きな言葉を選んで、色を付けて残せます
-romaji: suki na kotoba o erande, iro o tsukete nokosemasu
-en: Select the words you love and keep them in colour
+ja: 優しくなれたらいいのに
+romaji: Yasashiku naretara ii no ni
+en: I wish I could be kind.
+
+ja: 一人じゃ孤独を感じられない
+romaji: Hitori ja kodoku wo kanjirarenai
+en: I can’t feel loneliness when I’m alone,
+
+ja: だから　For you…
+romaji: Dakara For you…
+en: So, for you…
+
+ja: 強くなれるように　いつか届くように
+romaji: Tsuyoku nareru you ni itsuka todoku you ni
+en: So I can become stronger, so one day I can reach you,
+
+ja: 君にも同じ孤独をあげたい
+romaji: Kimi ni mo onaji kodoku wo agetai
+en: I want to give you the same loneliness,
+
+ja: だから　I sing this song for you
+romaji: Dakara I sing this song for you
+en: So, I sing this song for you.
+
+[Verse 2]
+ja: 起きたくない朝も　君の顔のために起きるよ
+romaji: Okitakunai asa mo kimi no kao no tame ni okiru yo
+en: Even on mornings when I don’t want to wake up, I wake up for your face.
+
+ja: 眠れない夜は　君がくれた歌を口ずさむんだ
+romaji: Nemurenai yoru wa kimi ga kureta uta wo kuchizusamun da
+en: On sleepless nights, I hum the song you gave me.
+
+---
+ja: 勘違いしないでよ　誰もなにも君に頼ろうと
+romaji: Kanchigai shinaide yo daremo nanimo kimi ni tayorou to
+en: Don’t misunderstand me, no one thinks
+
+ja: 思ってるわけじゃないから
+romaji: Omotteru wake janai kara
+en: I’m relying on you for anything.
+
+[Chorus]
+ja: 誰かの為じゃなく　自分の為にだけ
+romaji: Dareka no tame janaku jibun no tame ni dake
+en: I wish I could sing, not for someone else, but only for myself,
+
+ja: 歌える歌があるなら
+romaji: Utaeru uta ga aru nara
+en: If I could sing a song like that,
+
+ja: 私はそんなの覚えたくない
+romaji: Watashi wa sonna no oboetakunai
+en: I don’t want to learn something like that.
+
+ja: だから　For you…
+romaji: Dakara For you…
+en: So, for you…
+
+ja: 慣れてるはずなのに　素直になれるのに
+romaji: Nareteru hazu na no ni sunao ni nareru no ni
+en: Even though I should be used to it, I can be honest,
+
+ja: 誤解されると張り裂けそうさ
+romaji: Gokai sareru to harisakesou sa
+en: But when misunderstood, I feel like I might tear apart.
+
+ja: だから　I sing this song for you
+romaji: Dakara I sing this song for you
+en: So, I sing this song for you.
+
+[Bridge]
+ja: I want to make you fly
+romaji: I want to make you fly
+en: I want to make you fly,
+
+ja: 傷つけさせてよ　直してみせるよ
+romaji: Kizutsukesasete yo naoshite miseru yo
+en: Let me let you get hurt, I’ll fix it for you.
+
+ja: 飛びたいときは
+romaji: Tobitai toki wa
+en: When you want to fly,
+
+ja: You will always give me a brighter sky
+romaji: You will always give me a brighter sky
+en: You will always give me a brighter sky.
+
+ja: You want to make me cry
+romaji: You want to make me cry
+en: You want to make me cry,
+
+ja: 悲しみで教えてくれた喜び
+romaji: Kanashimi de oshiete kureta yorokobi
+en: The joy you taught me through sadness,
+
+ja: 輝きたいときは
+romaji: Kagayakitai toki wa
+en: When I want to shine,
+
+ja: You will always give me a darker sky
+romaji: You will always give me a darker sky
+en: You will always give me a darker sky.
+
+[Chorus]
+ja: 誰かの為じゃなく　自分の為にだけ
+romaji: Dareka no tame janaku jibun no tame ni dake
+en: Not for someone else, but only for myself.
+
+ja: 優しくなれたらいいのに
+romaji: Yasashiku naretara ii no ni
+en: I wish I could be kind,
+
+ja: 一人じゃ孤独を感じられない
+romaji: Hitori ja kodoku wo kanjirarenai
+en: I can’t feel loneliness when I’m alone,
+
+ja: だから　For you…
+romaji: Dakara For you…
+en: So, for you…
+
+ja: 強くなれるように　いつか届くように
+romaji: Tsuyoku nareru you ni itsuka todoku you ni
+en: So I can become stronger, so one day I can reach you,
+
+ja: 君にも同じ孤独をあげたい
+romaji: Kimi ni mo onaji kodoku wo agetai
+en: I want to give you the same loneliness,
+
+ja: だから　I sing this song for you
+romaji: Dakara I sing this song for you
+en: So, I sing this song for you.
+
+[Chorus]
+ja: 誰かの為じゃなく　自分の為にだけ
+romaji: Dareka no tame janaku jibun no tame ni dake
+en: I wish I could sing, not for someone else, but only for myself,
+
+ja: 歌える歌があるなら
+romaji: Utaeru uta ga aru nara
+en: If I could sing a song like that,
+
+ja: 私はそんなの覚えたくない
+romaji: Watashi wa sonna no oboetakunai
+en: I don’t want to learn something like that.
+
+ja: だから　For you…
+romaji: Dakara For you…
+en: So, for you…
+
+ja: 慣れてるはずなのに　素直になれるのに
+romaji: Nareteru hazu na no ni sunao ni nareru no ni
+en: Even though I should be used to it, I can be honest,
+
+ja: 誤解されると張り裂けそうさ
+romaji: Gokai sareru to harisakesou sa
+en: But when misunderstood, I feel like I might tear apart.
+
+ja: だから　I sing this song for you
+romaji: Dakara I sing this song for you
+en: So, I sing this song for you.
