@@ -113,7 +113,7 @@ en: Let me let you get hurt, I’ll fix it for you.
 
 ja: 飛びたいときは
 romaji: Tobitai toki wa
-en: When you want to fly,
+en: When I want to fly,
 
 ja: You will always give me a brighter sky
 romaji: You will always give me a brighter sky
