@@ -20,9 +20,9 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/')
             <span class="tracks__main">
               <span class="tracks__title">
                 {s.data.title}
-                {s.data.titleOriginal && <span class="tracks__orig" lang="ja">{s.data.titleOriginal}</span>}
+                {s.data.titleOriginal && <span class="tracks__orig notranslate" translate="no" lang="ja">{s.data.titleOriginal}</span>}
               </span>
-              <span class="tracks__meta">{s.data.artist}{s.data.artistOriginal && <span lang="ja"> {s.data.artistOriginal}</span>}{s.data.year && ` · ${s.data.year}`}</span>
+              <span class="tracks__meta">{s.data.artist}{s.data.artistOriginal && <span class="notranslate" translate="no" lang="ja"> {s.data.artistOriginal}</span>}{s.data.year && ` · ${s.data.year}`}</span>
               {s.data.summary && <span class="tracks__sum">{s.data.summary}</span>}
             </span>
             <span class="tracks__langs">{s.data.languages.map((l) => l.label).join(' / ')}</span>

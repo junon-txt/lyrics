@@ -20,7 +20,8 @@ export default function LyricsView({ song, from = 1, to = Infinity, variant = 'p
 
   return (
     <div
-      class={`lyrics lyrics--${variant} lyrics--${view.mode} ${view.ruby ? 'ruby-on' : 'ruby-off'}`}
+      translate="no"
+      class={`lyrics notranslate lyrics--${variant} lyrics--${view.mode} ${view.ruby ? 'ruby-on' : 'ruby-off'}`}
       data-song={song.id}
       onPointerOver={onOver}
       onPointerOut={onOut}

@@ -37,7 +37,7 @@ export default function LyricsPanel({ song }) {
   const multi = song.languages.length > 1
 
   return (
-    <aside class={`panel${open ? ' is-open' : ''}`} aria-label="Lyrics">
+    <aside class={`panel notranslate${open ? ' is-open' : ''}`} translate="no" aria-label="Lyrics">
       <button class="panel__handle" onClick={() => drawer.set(!open)} aria-expanded={open}>
         <span>Lyrics</span><span class="panel__chev" aria-hidden="true">{open ? '↓' : '↑'}</span>
       </button>

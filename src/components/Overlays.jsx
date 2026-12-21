@@ -153,7 +153,7 @@ function Tip({ t }) {
   const isWord = t.s != null
   const chars = isWord ? [...t.s].filter((c) => t.glyphs[c]) : [t.ch]
   return (
-    <div class="tip" ref={ref} style={pos} role="tooltip">
+    <div class="tip notranslate" translate="no" ref={ref} style={pos} role="tooltip">
       {isWord && (
         <div class="tip__word">
           <span class="tip__w" lang={t.script}>{t.s}</span>
@@ -217,7 +217,7 @@ function Editor({ ed }) {
   return (
     <>
       <div class="scrim" onPointerDown={close} />
-      <div class="editor" ref={ref} style={pos} role="dialog" aria-label="Note">
+      <div class="editor notranslate" translate="no" ref={ref} style={pos} role="dialog" aria-label="Note">
         {ed.readOnly ? (
           <>
             <div class="editor__kicker">Author's note</div>

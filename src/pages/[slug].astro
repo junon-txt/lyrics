@@ -23,8 +23,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/')
     <article class="essay">
       <nav class="crumbs"><a href={base}>← All songs</a></nav>
       <header class="song__head">
-        <p class="kicker">{d.artist}{d.artistOriginal && <span class="kicker__orig" lang="ja"> · {d.artistOriginal}</span>}</p>
-        <h1>{d.title}{d.titleOriginal && <span class="song__orig" lang="ja">{d.titleOriginal}</span>}</h1>
+        <p class="kicker">{d.artist}{d.artistOriginal && <span class="kicker__orig notranslate" translate="no" lang="ja"> · {d.artistOriginal}</span>}</p>
+        <h1>{d.title}{d.titleOriginal && <span class="song__orig notranslate" translate="no" lang="ja">{d.titleOriginal}</span>}</h1>
         <p class="song__meta">{[d.album && <em>{d.album}</em>, d.year].filter(Boolean).map((x, i) => <>{i > 0 && ' · '}{x}</>)}</p>
       </header>
       <Player client:visible media={d.media} title={d.title} artist={d.artist} />

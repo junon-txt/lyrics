@@ -10,3 +10,6 @@ Static lyrics + essays site. Read README.md for the content format.
   Use `import.meta.env.BASE_URL` for internal links.
 - After changing CJK text in any lyrics.txt, run `npm run dict` and commit src/data/glyphs.json.
 - Don't commit full copyrighted lyrics on the author's behalf; the author pastes them.
+- Lyrics UI is marked `translate="no"` + `notranslate`: browser auto-translate (Chrome/iOS Google
+  Translate) otherwise rewrites lyric lines and turns line numbers into words ("twenty one").
+  Keep that on anything new that shows lyrics; the essay stays translatable.
